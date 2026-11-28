@@ -1,0 +1,21 @@
+{
+  "name": "Saaba Example",
+  "version": "1.0.0",
+  "id": "saaba.example",
+  "screens": {
+    "main": {
+      "type": "list",
+      "title": "Saaba Example App",
+      "items": [
+        {
+          "text": "Hello from Saaba!",
+          "action": "showMessage"
+        },
+        {
+          "text": "Settings",
+          "action": "showSettings"
+        }
+      ]
+    }
+  }
+}

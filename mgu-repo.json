@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "saaba_example_app",
+      "kind": "app",
+      "path": "apps/saaba_example_app",
+      "build": "unit"
+    }
+  ]
+}
