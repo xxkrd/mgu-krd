@@ -1,6 +1,6 @@
 {
   "name": "saaba_example_app",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "Example app for Saaba MGU Apps",
   "main": "javascript/app.js",
   "mguHmi": ["ID7"],
