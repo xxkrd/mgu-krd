@@ -2,12 +2,5 @@
   "schema": 1,
   "id": "saaba_example_app",
   "version": "1.0.0",
-  "tree": "package",
-  "modules": [
-    "javascript/app.js"
-  ],
-  "sdk": [
-    "oap-sdk/src/core/OnlineApp.js",
-    "oap-sdk/src/logging/logging"
-  ]
+  "tree": "package"
 }
