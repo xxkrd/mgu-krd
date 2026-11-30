@@ -1,0 +1,10 @@
+{
+  "id": "saaba_example_app",
+  "name": "Saaba Example App",
+  "version": "1.0.0",
+  "description": "Background image changer for iDrive",
+  "author": "Saaba",
+  "mguHmi": ["ID7"],
+  "mguInternet": false,
+  "main": "javascript/app.js"
+}
